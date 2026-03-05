@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <h2>Calcolatore kWh</h2>
+</head>
+<body>
+   <input type="number" id="watt" placeholder="Potenza in Watt">  
+   <input type="number" id="ore" placeholder="Ore d'uso giornaliere">
+   <button onclick="calcolaKwh()">Calcola</button>
+   <p id="risultato">Consumo:</p>
+
+ 
+
+
+
+    <script>
+
+    function calcolaKwh(){
+    
+        let Watt = parseFloat(document.getElementById("watt").value);
+        let ore = parseFloat(document.getElementById("ore").value);
+        let kWh = Watt * ore
+        document.getElementById("risultato").innerHTML = kWh
+
+
+
+    }
+   </script>
+
+
+
+
+
+
+
+
+</body>
+</html>
